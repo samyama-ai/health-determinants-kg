@@ -17,7 +17,7 @@
       "caption": "indicator_name"
     },
     "NutritionIndicator": {
-      "icon": "lucide:Apple",
+      "icon": "lucide:Baby",
       "color": "#fbbf24",
       "caption": "indicator_name"
     },
@@ -32,7 +32,7 @@
       "caption": "indicator_name"
     },
     "WaterResource": {
-      "icon": "lucide:Droplets",
+      "icon": "lucide:Droplet",
       "color": "#22d3ee",
       "caption": "indicator_name"
     }
