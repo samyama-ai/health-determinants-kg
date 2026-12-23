@@ -1,0 +1,41 @@
+{
+  "format": "samyama.icons/1",
+  "nodes": {
+    "Country": {
+      "icon": "lucide:Globe",
+      "color": "#60a5fa",
+      "caption": "name"
+    },
+    "DemographicProfile": {
+      "icon": "lucide:Users",
+      "color": "#a78bfa",
+      "caption": "indicator_name"
+    },
+    "EnvironmentalFactor": {
+      "icon": "lucide:Leaf",
+      "color": "#34d399",
+      "caption": "indicator_name"
+    },
+    "NutritionIndicator": {
+      "icon": "lucide:Baby",
+      "color": "#fbbf24",
+      "caption": "indicator_name"
+    },
+    "Region": {
+      "icon": "lucide:Map",
+      "color": "#818cf8",
+      "caption": "name"
+    },
+    "SocioeconomicIndicator": {
+      "icon": "lucide:Coins",
+      "color": "#fb923c",
+      "caption": "indicator_name"
+    },
+    "WaterResource": {
+      "icon": "lucide:Droplet",
+      "color": "#22d3ee",
+      "caption": "indicator_name"
+    }
+  },
+  "edges": {}
+}
