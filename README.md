@@ -54,6 +54,26 @@ New here? Start with the guides:
 
 ## Schema
 
+<!-- schema:begin -->
+<!-- samyama schema health-determinants.sgsnap | Samyama Graph v1.20.0 | sha256 b94a0eba1efd6bda5cac84c053f110a7ba79ac5359af9cce1a0b9c2aa431ce94 | 2026-12-24 -->
+```mermaid
+graph LR
+    Country["Country<br/>211"]
+    DemographicProfile["DemographicProfile<br/>107088"]
+    EnvironmentalFactor["EnvironmentalFactor<br/>33847"]
+    NutritionIndicator["NutritionIndicator<br/>14073"]
+    Region["Region<br/>7"]
+    SocioeconomicIndicator["SocioeconomicIndicator<br/>52367"]
+    WaterResource["WaterResource<br/>32209"]
+    Country -->|"DEMOGRAPHIC_OF (107088)"| DemographicProfile
+    Country -->|"ENVIRONMENT_OF (33847)"| EnvironmentalFactor
+    Country -->|"HAS_INDICATOR (52367)"| SocioeconomicIndicator
+    Country -->|"IN_REGION (211)"| Region
+    Country -->|"NUTRITION_STATUS (14073)"| NutritionIndicator
+    Country -->|"WATER_RESOURCE_OF (32209)"| WaterResource
+```
+<!-- schema:end -->
+
 **7 node labels** — Country, Region, SocioeconomicIndicator, DemographicProfile, EnvironmentalFactor, WaterResource, NutritionIndicator
 
 **6 edge types** — HAS_INDICATOR, DEMOGRAPHIC_OF, ENVIRONMENT_OF, WATER_RESOURCE_OF, NUTRITION_STATUS, IN_REGION
